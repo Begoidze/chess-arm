@@ -1,0 +1,6 @@
+Chess pieces: "Chess Set" by Jacob G
+https://www.printables.com/model/32741-chess-set
+Licence: Creative Commons Attribution-NoDerivatives 4.0 (CC BY-ND 4.0)
+
+The STL files in this folder are the designer's original files, unchanged.
+The simulator shows them at 90 % size (the number is in pieces.json); print them at 90 % too.

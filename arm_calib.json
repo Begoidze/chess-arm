@@ -1,0 +1,32 @@
+{
+ "zero": {
+  "base": 92.32266340897013,
+  "shoulder": 95.67365458742506,
+  "upper": 91.82792459395571,
+  "elbow": 58.0,
+  "wrist": 95.0
+ },
+ "scale": {
+  "base": -0.6852186276073202,
+  "shoulder": -0.634445631670183,
+  "upper": 0.7012251601040337,
+  "elbow": 1.0555555555555556,
+  "wrist": 1.0
+ },
+ "grip": null,
+ "info": {
+  "points": 13,
+  "error_mm": 5.26,
+  "base_squares": 8,
+  "base_error_mm": 8.0,
+  "board_shift": [
+   0.0,
+   -4.8
+  ],
+  "elbow_measured": {
+   "straight": 58,
+   "right_angle": 153
+  },
+  "board_gap_mm": 10
+ }
+}

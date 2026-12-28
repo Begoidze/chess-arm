@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+arm_log*.txt
+camera_log/
+camera_misses/
+camera_before.jpg
+camera_after.jpg
+camera_grid.png
+camera_last.png
+*_backup.py

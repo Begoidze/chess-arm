@@ -1,0 +1,38 @@
+{
+ "pawn": {
+  "z": 28.3,
+  "close": 5.3,
+  "open": 27.0,
+  "success": "8 mm lower than first learned; 78/78 random moves on 30 mm squares"
+ },
+ "rook": {
+  "z": 37.8,
+  "close": 12.7,
+  "open": 27.0,
+  "success": "height set by hand"
+ },
+ "knight": {
+  "z": 36.8,
+  "close": 6.3,
+  "open": 27.0,
+  "success": "8 mm lower than first learned; 78/78 random moves on 30 mm squares"
+ },
+ "bishop": {
+  "z": 40.3,
+  "close": 7.6,
+  "open": 27.0,
+  "success": "8 mm lower than first learned; 78/78 random moves on 30 mm squares"
+ },
+ "queen": {
+  "z": 43.8,
+  "close": 12.0,
+  "open": 27.0,
+  "success": "8 mm lower than first learned; 78/78 random moves on 30 mm squares"
+ },
+ "king": {
+  "z": 48.3,
+  "close": 11.5,
+  "open": 27.0,
+  "success": "8 mm lower than first learned; 78/78 random moves on 30 mm squares"
+ }
+}
